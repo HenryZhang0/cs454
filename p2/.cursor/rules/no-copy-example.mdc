@@ -1,0 +1,14 @@
+---
+description: Do not copy from example/; use only as reference when stuck
+alwaysApply: true
+---
+
+# Example solution — reference only
+
+The `example/` directory contains a working solution. **Do not copy from it.**
+
+- **Never** copy or paraphrase code from `example/`. Copying would violate academic integrity.
+- Use `example/` only:
+  - When stuck on a design or implementation decision — peek for a hint, then implement in your own way.
+  - When writing or running tests — to understand expected behaviour and guide test cases.
+- When in doubt, implement from the spec (P1-P2 Spec.pdf) and P2_PLAN.md instead of the example.

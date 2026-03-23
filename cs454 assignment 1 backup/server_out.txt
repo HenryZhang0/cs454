@@ -1,0 +1,2 @@
+export SERVER_ADDRESS=ubuntu2204-002
+export SERVER_PORT=56595
